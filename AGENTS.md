@@ -17,3 +17,7 @@ Use existing tooling, keep dependencies minimal and default to zero new spend. A
 - Lock the evaluation plan before testing. Split matches chronologically and use only information available at forecast time, before kickoff.
 - Compare forecasts with the baseline and check calibration for all three outcomes. Before release, require an independent reviewer to reproduce the evaluation from the recorded inputs and verify the results.
 - The first model and acceptance thresholds are pending decisions for task 00.4.
+
+## Research records
+
+Follow the [research workflow](RESEARCH.md), register inputs in [Data sources](DATA_SOURCES.md) and record runs in [Experiments](EXPERIMENTS.md).
