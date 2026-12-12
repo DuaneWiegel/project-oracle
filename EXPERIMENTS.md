@@ -50,3 +50,33 @@ R1 select executed b1236bf, data SHA256 dd9ef49ad2a8b97e1db00f70e8c2e24525734958
 252 configurations, full search in local/search.csv. Validation LL/Brier
 fixed .990864/.591993, Davidson .989369/.591773, margin .994832/.595500.
 Freeze forecast-v1.json before evaluation. No tuning on evaluation results.
+
+R1 evaluation 48ba590 on 2026-12-12 UTC. Dates per DATA_SOURCES.md.
+For all folds see [full results](REPORT.md).
+Selected 1.03179/.62025 vs fixed 1.02854/.61629. Signed H/D/A
+forecast errors +4.62/−5.65/+1.03 percentage points. Retain comparator.
+[Independent reproduction](REVIEW.md) passed. Final workflow rerun with
+commit-pinned acquisition and compact archive checks reproduced these SHA256s.
+
+- predictions.csv 95912f1f62eef7a8ee437fb585ec94276ae3a101281387b080d20473f58e4c60
+- metrics.json 3a97c034ec236022efd8191fa0808c5edf66c56d17668b1af958175874e8b973
+- search.csv b270a53f87c2bf2c32b7998f38c3a082fe651de84af6c4df3565af7a4e893376
+
+## Decision record
+
+- Main contained only AGENTS.md. Reused the research workflow from
+  docs/research-conventions (1389d62) and the existing Phase 0 snapshot
+  decisions and comparator. Subsequent project records describe a frozen
+  prospective pair beyond the pending task in AGENTS.md. R1 is separate,
+  changes no acceptance criteria and uses no additional providers.
+- Matched the earlier two-season replay for comparability, adding a
+  development shortlist to limit validation searches. Selected on proper
+  scores. Kept the poor final result. No retrospective recalibration.
+- Applied Data quality, notebook, visualization, reporting and validation
+  workflows. Data settings had no custom metric definitions. No dedicated
+  Data statistical execution endpoint was exposed. Some shared guides
+  were inaccessible. Local standard-library scripts implement the checks,
+  computations and notebook equivalent with no hosting or extra spend.
+- W1 private window preflight, 2026-12-12, [snapshot and command](WINDOW.md).
+  Withheld due to 95 absent standard full-time fields. No forecasts scored
+  or registered. Preserve the existing four-hour budget.
