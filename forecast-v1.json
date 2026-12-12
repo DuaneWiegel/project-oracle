@@ -1,0 +1,9 @@
+{
+  "family": "davidson",
+  "k": 32,
+  "home": 85,
+  "retain": 1.0,
+  "entrant": -100,
+  "carry_return": true,
+  "draw": 0.24
+}

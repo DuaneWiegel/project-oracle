@@ -94,4 +94,6 @@ if __name__ == "__main__":
     if phase == "select":
         select([m for m in load(DATA) if m.season < 2025])
     else:
+        if LOCK.read_bytes() != Path("forecast-v1.json").read_bytes():
+            raise ValueError("configuration differs from research lock")
         evaluate(load(DATA), Config(**json.loads(LOCK.read_text())))

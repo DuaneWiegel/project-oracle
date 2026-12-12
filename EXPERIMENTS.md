@@ -45,3 +45,8 @@ strata and paired circular four-week block intervals (2000, seed 731).
 No retrospective release rule. No changes to the prospective protocol.
 Use python run.py select then python run.py evaluate. Record executable
 revisions, exact grid and outcomes below.
+
+R1 select executed b1236bf, data SHA256 dd9ef49ad2a8b97e1db00f70e8c2e245257349589d28eccc932bcc21aff8d8b9.
+252 configurations, full search in local/search.csv. Validation LL/Brier
+fixed .990864/.591993, Davidson .989369/.591773, margin .994832/.595500.
+Freeze forecast-v1.json before evaluation. No tuning on evaluation results.
